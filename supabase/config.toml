@@ -1,0 +1,16 @@
+project_id = "gkuuvxbrfxhniksoumne"
+
+[functions.generate-habits]
+verify_jwt = false
+
+[functions.complete-habit]
+verify_jwt = false
+
+[functions.validate-image]
+verify_jwt = false
+
+[functions.generate-bonus-habits]
+verify_jwt = false
+
+[functions.analyze-reflection]
+verify_jwt = false
